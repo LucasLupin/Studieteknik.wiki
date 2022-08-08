@@ -9,3 +9,5 @@ Markdown : [Tutorial](https://www.markdowntutorial.com/lesson/1)
 * [Headers](https://github.com/LucasLupin/Studieteknik/wiki/Headers)
 
 * [Links](https://github.com/LucasLupin/Studieteknik/wiki/Links)
+
+* [Images](https://github.com/LucasLupin/Studieteknik/wiki/Images)
