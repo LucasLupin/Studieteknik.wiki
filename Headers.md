@@ -1,1 +1,1 @@
-![Headers](file:///Users/lucas/Pictures/Photos%20Library.photoslibrary/private/com.apple.Photos/ExternalEditSessions/EC57FE15-D079-49AA-950E-DD01618B48F7/Untitled.png)
+![](file:///Users/lucas/Pictures/Photos%20Library.photoslibrary/private/com.apple.Photos/ExternalEditSessions/EC57FE15-D079-49AA-950E-DD01618B48F7/Untitled.png)
