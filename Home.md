@@ -11,3 +11,5 @@ Markdown : [Tutorial](https://www.markdowntutorial.com/lesson/1)
 * [Links](https://github.com/LucasLupin/Studieteknik/wiki/Links)
 
 * [Images](https://github.com/LucasLupin/Studieteknik/wiki/Images)
+
+* [Blockquotes](https://github.com/LucasLupin/Studieteknik/wiki/Blockquotes)
