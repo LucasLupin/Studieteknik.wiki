@@ -1,0 +1,1 @@
+![Italics and Bold](file:///Users/lucas/Pictures/Photos%20Library.photoslibrary/private/com.apple.Photos/ExternalEditSessions/DBF904A9-8DBD-4FE5-90CC-40A05949428A/Image%2008-08-2022%20at%2010.05.jpeg)
