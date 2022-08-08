@@ -3,3 +3,5 @@
 [Se Målpind](https://github.com/LucasLupin/Studieteknik/wiki/M%C3%A5lPind)
 
 Markdown : [Tutorial](https://www.markdowntutorial.com/lesson/1)
+
+[Italics And Bold](https://github.com/LucasLupin/Studieteknik/wiki/Italics-and-Bold)
