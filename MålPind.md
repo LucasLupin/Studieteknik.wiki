@@ -4,3 +4,7 @@
 * GitHub / Wiki – Markdown sprog
 * UseCase, WireFrame, mockup og prototyping 
 * Softwareudvikling modeler: Vandfaldmodel, V-vodel og Agile
+
+2.) Eleven bliver introduceret til informationssøgning, motivation, planlægning, metode, rapportskrivning og formidling.
+* Notation teknik (bog: 10 steps to… af Thomas Frank)
+* Rapportskrivning
