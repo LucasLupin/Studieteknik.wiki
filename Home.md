@@ -19,3 +19,5 @@ Markdown : [Tutorial](https://www.markdowntutorial.com/lesson/1)
 * [Paragraphs](https://github.com/LucasLupin/Studieteknik/wiki/Paragraphs)
 
 ## Softwareudviklingsmodel
+
+* [3 Udviklings Scenarioer](https://github.com/LucasLupin/Studieteknik/wiki/3-udviklings-scenarioer)
