@@ -21,3 +21,5 @@ Markdown : [Tutorial](https://www.markdowntutorial.com/lesson/1)
 ## Softwareudviklingsmodel
 
 * [3 Udviklings Scenarioer](https://github.com/LucasLupin/Studieteknik/wiki/3-udviklings-scenarioer)
+
+* [Board](https://github.com/users/LucasLupin/projects/2/views/1)
