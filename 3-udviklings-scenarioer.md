@@ -8,8 +8,7 @@
         Her ville jeg forslå at bruge Agile, da vi snakker mange mennesker skal arbejde på et Projekt og det kræver for det meste at der er 
         struktur på det. Jeg tænker agile også ville gavne når det kommer til at høre kundes behov.
 
-#### **3.) Firmaet skal udvikle en app som en udvalgt gruppe af befolkning skal anvende. Firmaet afgøre selv design hvor brugerne bare selv må 
-     #### **lære at bruge app’engennem en serie af vejledninger. (f.eks. itsLearningapplikation): **
+#### **3.) Firmaet skal udvikle en app som en udvalgt gruppe af befolkning skal anvende. Firmaet afgøre selv design hvor brugerne bare selv må lære at bruge app’engennem en serie af vejledninger. (f.eks. itsLearningapplikation): **
 
         Jeg ville igen vælge at bruge agile, da jeg føler ved større projekter der om handler flere udviklere er det mere overskueligt med 
         agile. Ved at bruge agile ville de også kunne lige så stille lære befolkningen undervejs med projektet.
