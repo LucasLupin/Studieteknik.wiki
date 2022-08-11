@@ -32,3 +32,5 @@ Markdown : [Tutorial](https://www.markdowntutorial.com/lesson/1)
 
 * [WireFrame](https://github.com/LucasLupin/Studieteknik/wiki/WireFrame)
 
+* [Mockup](https://github.com/LucasLupin/Studieteknik/wiki/Mockup)
+
