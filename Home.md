@@ -25,3 +25,5 @@ Markdown : [Tutorial](https://www.markdowntutorial.com/lesson/1)
 * [My Burndown chart](https://github.com/users/LucasLupin/projects/2/views/1)
 
 ## Use Case
+
+* [My Burndown chart](https://github.com/LucasLupin/Studieteknik/wiki/Use-Case)
